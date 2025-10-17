@@ -5,7 +5,7 @@ import joblib
 app = Flask(__name__)
 CORS(app)
 
-# تحميل الموديل
+
 model, target_names = joblib.load("model.pkl")
 
 @app.route("/predict", methods=["POST"])
