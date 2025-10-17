@@ -1,0 +1,15 @@
+{
+    "accuracy": 100.0,
+    "total_samples": 150,
+    "features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "target_names": [
+        "setosa",
+        "versicolor",
+        "virginica"
+    ]
+}
